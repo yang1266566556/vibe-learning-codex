@@ -1,0 +1,16 @@
+{
+  "name": "vibe-learning-codex",
+  "version": "0.1.0",
+  "description": "Unofficial Windows-first Codex adaptation of Vibe Learning.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node compat-test.mjs",
+    "stop": "node serve.mjs stop"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
